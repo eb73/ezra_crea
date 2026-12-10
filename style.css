@@ -50,9 +50,21 @@ h1 { margin-top: 0; }
 }
 
 /* Portrait photos, ratio 4:5 (width:height) */
-.gallery .portrait img {
+.gallery .portrait45 img {
   height: auto;
   aspect-ratio: 4 / 5;
+}
+.gallery .portrait34 img{
+  height: auto;
+  aspect-ratio: 3 / 4;
+}
+
+.gallery.small34 {
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+}
+.gallery.small34 img {
+  height: auto;
+  aspect-ratio: 3 / 4;
 }
 
 .gallery figcaption { font-size: .9rem; padding-top: .4rem; }
