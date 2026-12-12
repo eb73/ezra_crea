@@ -59,12 +59,24 @@ h1 { margin-top: 0; }
   aspect-ratio: 3 / 4;
 }
 
+/* Portrait photos, ratio 3:4 */
 .gallery.small34 {
   grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
 }
 .gallery.small34 img {
   height: auto;
   aspect-ratio: 3 / 4;
+}
+
+/* Pair of images sharing one caption*/
+.gallery .pair { grid-column: span 2; }
+.gallery .pair-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+}
+@media (max-width: 30rem) {
+  .gallery .pair { grid-column: span 1; }
 }
 
 .gallery figcaption { font-size: .9rem; padding-top: .4rem; }
